@@ -1,0 +1,4 @@
+interface:
+  display_name: "Photo Cull · 拾光选片"
+  short_description: "Compare bursts, rank photos and curate travel albums · 摄影选片"
+  default_prompt: "Use $photo-cull to review my photos, explain the strongest frames, and build an interactive gallery in my language."
