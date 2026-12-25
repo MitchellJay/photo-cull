@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="364" viewBox="0 0 1200 364" role="img" aria-labelledby="label">
+<title id="label">Photo Cull · 拾光选片 · One burst, three wing positions. The middle frame separates the wings from the horizon.</title>
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#739fab"/><stop offset=".6" stop-color="#ffdfb1"/><stop offset="1" stop-color="#ee9870"/></linearGradient>
+<linearGradient id="sea" x2="0" y2="1"><stop stop-color="#adb8a9"/><stop offset="1" stop-color="#36616d"/></linearGradient>
+<linearGradient id="halo" x2="1" y2="0"><stop stop-color="#fce2ab" stop-opacity="0"/><stop offset=".5" stop-color="#ffdeaa"/><stop offset="1" stop-color="#ffebbd" stop-opacity="0"/></linearGradient>
+<clipPath id="clip"><rect width="368" height="220" rx="6"/></clipPath>
+<g id="land" clip-path="url(#clip)">
+<rect width="368" height="220" fill="url(#sky)"/>
+<circle cx="263" cy="94" r="29" fill="#fff1c2"/>
+<path d="M0 81 Q80 82 138 73 Q85 77 30 76Z M158 54 Q250 49 368 34 L368 42Z M278 80 L368 68V72Z" fill="#fff6cf" opacity=".48"/>
+<path d="M0 102 44 93 62 96 76 95 132 123 177 128 200 122 240 119 275 103 293 105 330 82 368 71V154H0" fill="#ab9085"/>
+<path d="M0 98 15 104 25 99 62 112 86 119 105 118 150 137 225 136 262 119 276 116 331 98 368 80V149H0" fill="#60757b"/>
+<path d="M0 115 31 119 58 131 118 138 216 141 280 133 305 119 357 108 368 102V147H0" fill="#364f5a"/>
+<rect y="143" width="368" height="77" fill="url(#sea)"/>
+<path d="M229 143H297L320 221H205Z" fill="url(#halo)" opacity=".82"/>
+<path d="M14 151h98m29 2h78m-81 12h60m-194 7h68m-16 4h55m-37 16h58m-8-7h85m103-30h60m-65 37h61m-32-23h26m-202 39h52m-21-10h40m-125 6h28" fill="none" stroke="#d8e0d2" opacity=".45"/>
+<path d="M244 145h43m-37 4h27m-41 4h46m-34 6h43m-36 4h26m-47 6h36m-10 5h43m-56 4h40m-62 6h29m11 5h23m-42 7h54m-74 7h37m5 7h28" fill="none" stroke="#ffefc1" stroke-width="2"/>
+<path fill="#162d34" d="M0 205 34 202 56 213 75 215 91 220H0 M368 187 339 191 321 201 302 201 282 212 241 220H368Z"/>
+</g>
+<path id="body" d="M-62 5 -40 1Q-18-6 0-6Q14-6 26-14Q34-22 42-18L55-14 42-13Q35-11 29-6C8 12-7 11-31 7L-58 16 -50 7Z"/>
+</defs>
+<rect fill="#10282d" width="1200" height="364" rx="13"/>
+<g font-family="Arial, sans-serif" fill="#eef1e9">
+<text x="28" y="42" font-size="23" font-weight="bold" letter-spacing="3">PHOTO CULL</text>
+<text x="236" y="41" font-size="20" letter-spacing="5">拾光选片</text>
+<text x="1170" y="40" text-anchor="end" font-size="15" fill="#acc7c7" letter-spacing="2">BURST REVIEW   /   连拍比较</text>
+<g transform="translate(28 65)">
+<use xlink:href="#land"/>
+<g transform="translate(146 131)" fill="#15252c"><path d="M4 0Q-23-5-43-17L-95-24Q-71-29-48-28Q-5-27 10-8 M9-3Q0-17-39-32L-78-53Q-25-41 7-22L22-9"/><use xlink:href="#body"/></g>
+<text y="254" font-size="17" fill="#a9c2c2">01　Overlap  /  轮廓重叠</text></g>
+<g transform="translate(416 65)">
+<rect x="-5" y="-5" width="378" height="230" rx="10" fill="none" stroke="#fdd18b" stroke-width="3"/>
+<use xlink:href="#land"/>
+<g transform="translate(176 110)" fill="#14252b"><path d="M18-6Q0-17 8-38L-23-90Q0-76 22-43L30-16Z"/><use xlink:href="#body"/><path d="M9 3Q-18 2-42-36L-87-74Q-65-70-34-55L-35-59Q-4-41 12-10Z"/></g>
+<text y="254" font-size="17" fill="#fdd18b" font-weight="bold">02　Pick  /  翼尖与山脊分离</text>
+<path d="M336 245l7 7 14-16" fill="none" stroke="#fdd18b" stroke-width="3"/></g>
+<g transform="translate(804 65)">
+<use xlink:href="#land"/>
+<g transform="translate(206 107)" fill="#15252c"><path d="M8-3Q-23-5-44 7L-95 16Q-64 18-40 17Q0 13 14 3"/><use xlink:href="#body"/><path d="M8 0Q-8 3-16 37L-51 72Q-13 60 0 40Q18 21 18-6Z"/></g>
+<text y="254" font-size="17" fill="#a9c2c2">03　Downstroke  /  振翅下落</text></g>
+</g></svg>
