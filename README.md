@@ -2,7 +2,17 @@
 
 **English** · [简体中文](README.zh-CN.md) · [Install](#install) · [How the travel preset works](#travel-ratings) · [MIT](LICENSE)
 
-**Which frame would you keep, and why?** Photo Cull is a Codex skill for photographers who come home with dozens of variations on the same moment. It compares nearby frames, explains what changed and builds a gallery where you make the final call.
+**Which frame would you keep, and why?** Photo Cull is a Codex skill that compares similar shots, explains close calls and gives you an interactive gallery for the final edit.
+
+## Start with my preset, tuned on 7+ years of travel photography
+
+**Photo Cull comes with [my scoring weights and travel star thresholds](assets/preset.json) ready for your first review.** You can start with a single folder of photos. You don't need an Eagle library or a training set.
+
+From May 2019 to September 2026, I put together **20 travel albums**. The first pass covered **36,791 distinct photos**. I used my star ratings to calibrate the preset in three passes. **4,291 photos I chose to keep** helped tune the first pass, and **1,041 photos I rated three stars or higher** helped tune the final selection. [See how I counted them](#travel-ratings).
+
+What does that taste look like? In one pair of portraits, the expression and the prayer flags in the background were nearly identical. I kept the frame where the skirt swung out in a wider arc. The extra space between the fabric and the figure made the movement feel alive.
+
+Send your favorites back to Codex and Photo Cull will adjust the weights for future reviews in that genre.
 
 ![Illustrated burst. In frame 02 the bird clears the ridge and its wings open against the sky.](assets/burst.svg)
 
@@ -48,7 +58,7 @@ If you already have Pillow 10.1+ in a suitable interpreter, use `--no-deps` and 
 
 ## Travel ratings
 
-The included [preset](assets/preset.json) was calibrated on **20 travel albums from one photographer**. It gives new users a starting point. Local genre preferences and a local travel model take precedence over their respective defaults.
+Your own genre preferences and travel settings take precedence over the corresponding defaults in the bundled preset.
 
 | Stage | Question | Threshold | Albums used |
 | --- | --- | ---: | ---: |
@@ -57,6 +67,23 @@ The included [preset](assets/preset.json) was calibrated on **20 travel albums f
 | 3 ★ | Would you show it as a highlight? | 72.000 | 15 |
 
 Each stage scores the image separately. The suggested rating counts consecutive passes from the first stage, with 3 meaning three or more. A score of 75 at stage one does **not** guarantee three stars. The first pass favors recall, the last favors precision. Actual results depend on your photographs and goals. Use scores for ranking. They do not measure probability.
+
+<details>
+<summary>How were the photos counted?</summary>
+
+The first pass covered 36,964 records, or 36,791 photos after deduplication by archived file fingerprints. Across all three stages, roughly 20,400 distinct frames contributed to weight updates after linking alternate versions. The table counts only batches that updated the preset.
+
+| Calibration stage | Examples used | Photographer’s picks at or above this rating |
+| --- | ---: | ---: |
+| 1 ★ · First pass | 19,790 | 4,291 |
+| 2 ★ · Second look | 4,525 | 1,902 |
+| 3 ★ · Highlights | 1,948 | 1,041 |
+
+A frame can appear at multiple stages, so the rows overlap. Later stages used the original ratings to rebuild their candidate pools, including some versions found only in the rated library. Of the first-stage examples, 9,926 were inferred to be unselected based on my practice of removing zero-star files. Cases with insufficient evidence were excluded at that stage. Held-out test albums were excluded from calibration.
+
+I tuned the scoring weights and thresholds. These counts describe the experience of one photographer and do not measure prediction accuracy.
+
+</details>
 
 For a neutral comparison, start a fresh scan with `--no-taste`. For an existing project, `travel --baseline` bypasses travel calibration while preserving its saved preference snapshot.
 
