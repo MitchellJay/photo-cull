@@ -1,6 +1,6 @@
 # Photo Cull · 拾光选片
 
-**English** · [简体中文](README.zh-CN.md) · [Install](#install) · [How the travel preset works](#travel-ratings) · [MIT](LICENSE)
+**English** · [简体中文](README.zh-CN.md) · [10+4 scoring](#104-scoring-system) · [Install](#install) · [How the travel preset works](#travel-ratings) · [MIT](LICENSE)
 
 **Which frame would you keep, and why?** Photo Cull is a Codex skill that compares similar shots, explains close calls and gives you an interactive gallery for the final edit.
 
@@ -10,9 +10,43 @@
 
 From May 2019 to September 2026, I put together **20 travel albums**. The first pass covered **36,791 distinct photos**. I used my star ratings to calibrate the preset in three passes. **4,291 photos I chose to keep** helped tune the first pass, and **1,041 photos I rated three stars or higher** helped tune the final selection. [See how I counted them](#travel-ratings).
 
-What does that taste look like? In one pair of portraits, the expression and the prayer flags in the background were nearly identical. I kept the frame where the skirt swung out in a wider arc. The extra space between the fabric and the figure made the movement feel alive.
-
 Send your favorites back to Codex and Photo Cull will adjust the weights for future reviews in that genre.
+
+## 10+4 Scoring System
+
+**Ten visual criteria** describe each frame. **Four travel adjustments** help decide which frames tell the story of a trip.
+
+### 10 visual criteria
+
+Codex scores each criterion from **0 to 10**. Photo Cull weights the scores by genre and purpose, then scales the weighted average to **100**. Your preferences change the weights while preserving the original marks. [Full review rubric](references/vision.en.md)
+
+| # | Criterion | What to look for |
+| ---: | --- | --- |
+| 1 | Subject | Where does your eye land first? Can you tell which subject or relationship matters? |
+| 2 | Timing and pose | Did the shutter catch the gesture, expression or change in light at its peak? |
+| 3 | Composition and edges | Do the framing, negative space and edge details guide the eye through the image? |
+| 4 | Light and shadow | Does the light give the subject shape? Are important details lost in highlights or shadows? |
+| 5 | Color and tone | Do the colors or the range of grays reinforce the mood? |
+| 6 | Focus and motion | Is the key detail in focus? Does any blur convey movement or obscure it? |
+| 7 | Background and space | Are the subject and background easy to separate? Do the layers give a sense of depth? |
+| 8 | Emotion and storytelling | What do a glance, a gesture or the surroundings reveal about the moment? |
+| 9 | Originality | What does this frame add to the other shots of the **same scene**? |
+| 10 | Fit for purpose | Does the frame have room for editing, stand on its own or serve a role in a series? |
+
+**How I weigh a close call.** In two portraits, the expression and the prayer flags behind the subject barely changed. I kept the frame where the skirt swung out in a wider arc. That sliver of space made the movement feel alive. Timing, space and storytelling all mattered here (2, 7 and 8).
+
+### 4 travel adjustments
+
+For [travel ratings](#travel-ratings), Photo Cull uses four signals to adjust each star stage separately. The ten original marks stay intact.
+
+| # | Signal | How it affects the comparison |
+| ---: | --- | --- |
+| +1 | Memory value | The scene’s role, visible story and your own input help estimate what you might miss if you skipped this frame. |
+| +2 | Scene representation | A frame that clearly shows the subject in its surroundings can stand in for the whole scene. |
+| +3 | Relative strength in a burst | Photo Cull measures the gap to the group average and the strongest frame. A near tie stays close even when the ranks differ. |
+| +4 | Distinctiveness across scenes | Photo Cull compares this scene with **other scenes in the album** to see how much new visual material it adds. |
+
+A quiet station photo might be the only record of your departure. Its travel rating can reflect that role even when its visual score is modest.
 
 ![Illustrated burst. In frame 02 the bird clears the ridge and its wings open against the sky.](assets/burst.svg)
 
@@ -30,7 +64,6 @@ Give me a gallery, travel stars and an English CSV. Leave originals alone.
 
 - **See what won the comparison.** Ask about a hand, a glance or the shape of a windblown coat. Inspect a full preview or crop before deciding a close call.
 - **Edit for a purpose.** Cull a shoot, shortlist finished work or sequence a portfolio. Ten visual criteria use different weights across 15 genres and three modes.
-- **Keep the story of a trip.** An ordinary station photo may be the only record of a departure. Four additional signals consider the memory, how well the frame represents the scene, how it compares with its neighbors and what it adds to the album.
 - **Teach it your taste.** Choose 1–10 favorites and optionally say why. Explicit feedback adjusts future reviews of the same genre on your machine. You can revise or withdraw it.
 - **Review in English or Chinese.** Switch languages in the HTML gallery, compare frames, mark keepers and export your decisions. Codex writes the review in the language you request.
 
